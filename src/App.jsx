@@ -6,6 +6,7 @@ import AdminLayout from './layouts/AdminLayout';
 
 // Import các Trang của Khách Hàng (Customer Pages)
 import Home from './pages/customer/Home';
+import ProductList from './pages/customer/ProductList';
 import ProductDetail from './pages/customer/ProductDetail';
 import Cart from './pages/customer/Cart';
 import Checkout from './pages/customer/Checkout';
@@ -22,6 +23,7 @@ export default function App() {
       <Routes>
         {/* ================= PHÂN VÙNG KHÁCH HÀNG ================= */}
         <Route path="/" element={<CustomerLayout><Home /></CustomerLayout>} />
+        <Route path="/products" element={<CustomerLayout><ProductList /></CustomerLayout>} />
         <Route path="/product/:id" element={<CustomerLayout><ProductDetail /></CustomerLayout>} />
         <Route path="/cart" element={<CustomerLayout><Cart /></CustomerLayout>} />
         <Route path="/checkout" element={<CustomerLayout><Checkout /></CustomerLayout>} />
